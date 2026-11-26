@@ -1,0 +1,4 @@
+settings.json
+settings.json.tmp
+auth.json
+*.log
