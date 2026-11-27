@@ -9,8 +9,8 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("Codex Limits Widget")]
 [assembly: AssemblyDescription("Windows desktop widget for OpenAI Codex usage limits")]
 [assembly: AssemblyProduct("Codex Limits Widget")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
+[assembly: AssemblyFileVersion("1.0.1.0")]
 
 internal static class WidgetLauncher
 {

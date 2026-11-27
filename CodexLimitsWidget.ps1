@@ -502,7 +502,9 @@ function Show-ResetCredits {
 function New-CliLaunchInfo {
     if (!$CodexExe) { throw 'Codex не найден.' }
     $start = [Diagnostics.ProcessStartInfo]::new((Join-Path $env:SystemRoot 'System32\cmd.exe'))
-    $start.Arguments = '/d /s /k ""%CODEX_WIDGET_COMMAND%""'
+    # START opens an independent window even when the widget's host is hidden.
+    $start.Arguments = '/d /v:off /c start "Codex CLI" /normal "%SystemRoot%\System32\cmd.exe" /d /v:on /s /k ""!CODEX_WIDGET_COMMAND!""'
+    $start.CreateNoWindow = $true
     $start.UseShellExecute = $false
     $documents = [Environment]::GetFolderPath('MyDocuments')
     if ($documents -and (Test-Path -LiteralPath $documents -PathType Container)) {
